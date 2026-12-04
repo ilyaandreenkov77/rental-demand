@@ -1,0 +1,10 @@
+{
+  "postgres_conn_id": "stayai_postgres",
+  "aws_conn_id": "stayai_s3",
+  "bucket": "YOUR_BUCKET",
+  "model_key": "stayai/models/batch_v2/stayai_catboost.cbm",
+  "features_key": "stayai/models/batch_v2/stayai_features.json",
+  "work_prefix": "stayai/runs",
+  "snapshot_table": "final_project.smartscore_test_snapshot",
+  "prediction_table": "public.smartscore_predict"
+}
